@@ -1,0 +1,16 @@
+﻿
+[DIRECT] POST http://127.0.0.1:9201/a2a run_id=terminal-direct-0b5126
+messageId=8c2c811a3d394e32bfa0b577f45b5c4b
+amount=100 first : http=200 guard=direct rpc_error=none taskId=5e6ef1d6-9327-43f3-85b8-88433e73c8ed effect_id=2a38393270e949029a196e307c839a87 amount=100
+amount=999 retry : http=200 guard=direct rpc_error=none taskId=c4a0a403-bbd0-4ed1-b8cd-0dc491afc9f9 effect_id=f1f2755f770a414ebb93e25922d2aa16 amount=999
+ledger count=2
+  effect_id=2a38393270e949029a196e307c839a87 taskId=5e6ef1d6-9327-43f3-85b8-88433e73c8ed amount=100 pid=11808
+  effect_id=f1f2755f770a414ebb93e25922d2aa16 taskId=c4a0a403-bbd0-4ed1-b8cd-0dc491afc9f9 amount=999 pid=11808
+
+[GUARD ] POST http://127.0.0.1:9202/a2a run_id=terminal-guard-9431d4
+messageId=4dfd900886084a738654b21d58dcafb1
+amount=100 first : http=200 guard=executed rpc_error=none taskId=d547d3c0-0902-4078-9938-5735b84c4b71 effect_id=41a27e41de3948e49e99a1e1e45bc208 amount=100
+amount=999 retry : http=200 guard=payload-conflict rpc_error=-32000 taskId=None effect_id=None amount=None
+  message=messageId payload conflict
+ledger count=1
+  effect_id=41a27e41de3948e49e99a1e1e45bc208 taskId=d547d3c0-0902-4078-9938-5735b84c4b71 amount=100 pid=11808

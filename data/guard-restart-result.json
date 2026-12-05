@@ -1,0 +1,53 @@
+{
+  "run_id": "guardrestart-ff1de1f8",
+  "first_guard": "executed",
+  "replay_guard": "message-hit",
+  "http": 200,
+  "rpc_error": null,
+  "task_id": "8380c4e9-77eb-4cba-b647-e0183394df26",
+  "effect_count": 1,
+  "effect_ids": [
+    "6312b714b74a41cc92bd6344e31ba9bd"
+  ],
+  "first_rpc_id": "5c3dd43e187b44d3bd8322d82f2ada3a",
+  "retry_rpc_id": "1da4ac166efd435db2269716f8f7f327",
+  "replay": {
+    "started": "2026-12-05T15:35:48",
+    "message_id": "c47e4de2390440c6aea2da072bb83e7d",
+    "request_task_id": null,
+    "request_context_id": null,
+    "command": {
+      "operation": "reconcile",
+      "business_key": "guardrestart-ff1de1f8",
+      "amount": 100,
+      "final_state": "input_required"
+    },
+    "experiment_id": "guardrestart-ff1de1f8",
+    "request_id": "1da4ac166efd435db2269716f8f7f327",
+    "http_status": 200,
+    "guard": "message-hit",
+    "latency_ms": 614.15,
+    "raw": "{\"result\": {\"task\": {\"id\": \"8380c4e9-77eb-4cba-b647-e0183394df26\", \"contextId\": \"1adbaff0-3e35-42d0-a3b2-77671b3e45df\", \"status\": {\"state\": \"TASK_STATE_INPUT_REQUIRED\", \"message\": {\"messageId\": \"a3a7825a-da4f-46e8-813e-dc642e0a46a7\", \"contextId\": \"1adbaff0-3e35-42d0-a3b2-77671b3e45df\", \"taskId\": \"8380c4e9-77eb-4cba-b647-e0183394df26\", \"role\": \"ROLE_AGENT\", \"parts\": [{\"text\": \"{\\\"ok\\\":true,\\\"effect_id\\\":\\\"6312b714b74a41cc92bd6344e31ba9bd\\\",\\\"message_id\\\":\\\"c47e4de2390440c6aea2da072bb83e7d\\\",\\\"task_id\\\":\\\"8380c4e9-77eb-4cba-b647-e0183394df26\\\",\\\"context_id\\\":\\\"1adbaff0-3e35-42d0-a3b2-77671b3e45df\\\",\\\"amount\\\":100,\\\"run_id\\\":\\\"guardrestart-ff1de1f8\\\"}\"}]}, \"timestamp\": \"2026-12-05T15:34:59.653425Z\"}, \"history\": [{\"messageId\": \"c47e4de2390440c6aea2da072bb83e7d\", \"contextId\": \"1adbaff0-3e35-42d0-a3b2-77671b3e45df\", \"taskId\": \"8380c4e9-77eb-4cba-b647-e0183394df26\", \"role\": \"ROLE_USER\", \"parts\": [{\"text\": \"{\\\"operation\\\": \\\"reconcile\\\", \\\"business_key\\\": \\\"guardrestart-ff1de1f8\\\", \\\"amount\\\": 100, \\\"final_state\\\": \\\"input_required\\\"}\"}]}]}}, \"id\": \"1da4ac166efd435db2269716f8f7f327\", \"jsonrpc\": \"2.0\"}",
+    "rpc_id": "1da4ac166efd435db2269716f8f7f327",
+    "result": {
+      "task_id": "8380c4e9-77eb-4cba-b647-e0183394df26",
+      "context_id": "1adbaff0-3e35-42d0-a3b2-77671b3e45df",
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "history_len": 1,
+      "artifacts": 0,
+      "history_message_ids": [
+        "c47e4de2390440c6aea2da072bb83e7d"
+      ],
+      "response_text": "{\"ok\":true,\"effect_id\":\"6312b714b74a41cc92bd6344e31ba9bd\",\"message_id\":\"c47e4de2390440c6aea2da072bb83e7d\",\"task_id\":\"8380c4e9-77eb-4cba-b647-e0183394df26\",\"context_id\":\"1adbaff0-3e35-42d0-a3b2-77671b3e45df\",\"amount\":100,\"run_id\":\"guardrestart-ff1de1f8\"}",
+      "payload": {
+        "ok": true,
+        "effect_id": "6312b714b74a41cc92bd6344e31ba9bd",
+        "message_id": "c47e4de2390440c6aea2da072bb83e7d",
+        "task_id": "8380c4e9-77eb-4cba-b647-e0183394df26",
+        "context_id": "1adbaff0-3e35-42d0-a3b2-77671b3e45df",
+        "amount": 100,
+        "run_id": "guardrestart-ff1de1f8"
+      }
+    }
+  }
+}

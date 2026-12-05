@@ -1,0 +1,20 @@
+{
+  "run_id": "legacy-race-8337d6",
+  "guards": [
+    "executed",
+    "executed"
+  ],
+  "errors": [
+    null,
+    null
+  ],
+  "effect_count": 2,
+  "effect_ids": [
+    "9312c4ca27ba41eb8136a9b1e4070a38",
+    "79a08da085a340839f0eedadf676a4ac"
+  ],
+  "task_ids": [
+    "8403b896-0164-4c03-a281-a7c2e4265260",
+    "03d8437c-388b-4dcd-9f4f-f84fdd2bfe9b"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "new_task_same_mid": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "executed": 20,
+      "message-hit": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 777.54,
+    "latency_p95_ms": 1349.34,
+    "latency_max_ms": 1486.12
+  },
+  "new_task_same_mid_changed_amount": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {
+      "-32000": 20
+    },
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 20
+    },
+    "guards": {
+      "executed": 20,
+      "payload-conflict": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 801.99,
+    "latency_p95_ms": 1397.77,
+    "latency_max_ms": 2215.02
+  },
+  "same_task_same_mid": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 60
+    },
+    "guards": {
+      "executed": 20,
+      "message-hit": 40
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 932.27,
+    "latency_p95_ms": 2469.34,
+    "latency_max_ms": 2858.32
+  },
+  "same_task_new_mid": {
+    "n": 20,
+    "effect_counts": {
+      "2": 20
+    },
+    "total_effects": 40,
+    "total_retry_effects": 20,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "executed": 40
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 20,
+    "latency_p50_ms": 1083.21,
+    "latency_p95_ms": 2030.28,
+    "latency_max_ms": 2372.04
+  },
+  "context_only_new_mid": {
+    "n": 20,
+    "effect_counts": {
+      "2": 20
+    },
+    "total_effects": 40,
+    "total_retry_effects": 20,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "executed": 40
+    },
+    "distinct_task_ids_per_trial": {
+      "2": 20
+    },
+    "trials_with_multiple_response_effect_ids": 20,
+    "latency_p50_ms": 1501.14,
+    "latency_p95_ms": 2165.87,
+    "latency_max_ms": 2418.55
+  },
+  "terminal_same_task": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_COMPLETED": 40
+    },
+    "guards": {
+      "executed": 20,
+      "message-hit": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 1092.38,
+    "latency_p95_ms": 2184.64,
+    "latency_max_ms": 2540.86
+  },
+  "timeout_then_retry_new_task": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 20,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "message-wait": 20,
+      "message-hit": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 1134.99,
+    "latency_p95_ms": 2256.39,
+    "latency_max_ms": 3137.14
+  },
+  "business_key_new_mid": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "executed": 20,
+      "business-hit": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 876.4,
+    "latency_p95_ms": 1364.17,
+    "latency_max_ms": 1489.22
+  },
+  "concurrent_same_task_same_mid": {
+    "n": 20,
+    "effect_counts": {
+      "2": 20
+    },
+    "total_effects": 40,
+    "total_retry_effects": 20,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 60
+    },
+    "guards": {
+      "executed": 40,
+      "message-wait": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 20,
+    "latency_p50_ms": 1327.88,
+    "latency_p95_ms": 2012.46,
+    "latency_max_ms": 2395.6
+  },
+  "concurrent_new_tasks_same_mid": {
+    "n": 20,
+    "effect_counts": {
+      "1": 20
+    },
+    "total_effects": 20,
+    "total_retry_effects": 0,
+    "rpc_errors": {},
+    "transport_errors": 0,
+    "states": {
+      "TASK_STATE_INPUT_REQUIRED": 40
+    },
+    "guards": {
+      "message-wait": 20,
+      "executed": 20
+    },
+    "distinct_task_ids_per_trial": {
+      "1": 20
+    },
+    "trials_with_multiple_response_effect_ids": 0,
+    "latency_p50_ms": 1694.2,
+    "latency_p95_ms": 3729.55,
+    "latency_max_ms": 4461.53
+  }
+}

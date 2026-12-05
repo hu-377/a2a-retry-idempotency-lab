@@ -1,0 +1,93 @@
+{
+  "run_id": "ttl-da216b60",
+  "message_id": "fff0e55acb414e7fbd944d1ce5a88258",
+  "wait_seconds": 2.5,
+  "first_guard": "executed",
+  "immediate_guard": "message-hit",
+  "expired_guard": "executed",
+  "first_task_id": "4e19c5fb-bc64-4fb4-ac47-48c834e0127b",
+  "expired_task_id": "0e1f930b-6873-4375-a885-140892e8d0c9",
+  "effect_ids": [
+    "8477b07a07c7486a9c51461f9f4eb80c",
+    "7b1a9d75454a497db3acf9391d09a074"
+  ],
+  "effect_count": 2,
+  "immediate": {
+    "started": "2026-12-05T14:41:54",
+    "message_id": "fff0e55acb414e7fbd944d1ce5a88258",
+    "request_task_id": null,
+    "request_context_id": null,
+    "command": {
+      "operation": "reconcile",
+      "business_key": "ttl-da216b60",
+      "amount": 100,
+      "final_state": "input_required"
+    },
+    "experiment_id": "ttl-da216b60",
+    "request_id": "86ce1ee458874d828dc4459c6707aaed",
+    "http_status": 200,
+    "guard": "message-hit",
+    "latency_ms": 753.84,
+    "raw": "{\"result\": {\"task\": {\"id\": \"4e19c5fb-bc64-4fb4-ac47-48c834e0127b\", \"contextId\": \"0463a8c6-cb34-4a85-b836-193cc3b9a5d9\", \"status\": {\"state\": \"TASK_STATE_INPUT_REQUIRED\", \"message\": {\"messageId\": \"79eb5d39-2862-41a6-9bf3-90acb95dc557\", \"contextId\": \"0463a8c6-cb34-4a85-b836-193cc3b9a5d9\", \"taskId\": \"4e19c5fb-bc64-4fb4-ac47-48c834e0127b\", \"role\": \"ROLE_AGENT\", \"parts\": [{\"text\": \"{\\\"ok\\\":true,\\\"effect_id\\\":\\\"8477b07a07c7486a9c51461f9f4eb80c\\\",\\\"message_id\\\":\\\"fff0e55acb414e7fbd944d1ce5a88258\\\",\\\"task_id\\\":\\\"4e19c5fb-bc64-4fb4-ac47-48c834e0127b\\\",\\\"context_id\\\":\\\"0463a8c6-cb34-4a85-b836-193cc3b9a5d9\\\",\\\"amount\\\":100,\\\"run_id\\\":\\\"ttl-da216b60\\\"}\"}]}, \"timestamp\": \"2026-12-05T14:41:54.667651Z\"}, \"history\": [{\"messageId\": \"fff0e55acb414e7fbd944d1ce5a88258\", \"contextId\": \"0463a8c6-cb34-4a85-b836-193cc3b9a5d9\", \"taskId\": \"4e19c5fb-bc64-4fb4-ac47-48c834e0127b\", \"role\": \"ROLE_USER\", \"parts\": [{\"text\": \"{\\\"operation\\\": \\\"reconcile\\\", \\\"business_key\\\": \\\"ttl-da216b60\\\", \\\"amount\\\": 100, \\\"final_state\\\": \\\"input_required\\\"}\"}]}]}}, \"id\": \"86ce1ee458874d828dc4459c6707aaed\", \"jsonrpc\": \"2.0\"}",
+    "rpc_id": "86ce1ee458874d828dc4459c6707aaed",
+    "result": {
+      "task_id": "4e19c5fb-bc64-4fb4-ac47-48c834e0127b",
+      "context_id": "0463a8c6-cb34-4a85-b836-193cc3b9a5d9",
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "history_len": 1,
+      "artifacts": 0,
+      "history_message_ids": [
+        "fff0e55acb414e7fbd944d1ce5a88258"
+      ],
+      "response_text": "{\"ok\":true,\"effect_id\":\"8477b07a07c7486a9c51461f9f4eb80c\",\"message_id\":\"fff0e55acb414e7fbd944d1ce5a88258\",\"task_id\":\"4e19c5fb-bc64-4fb4-ac47-48c834e0127b\",\"context_id\":\"0463a8c6-cb34-4a85-b836-193cc3b9a5d9\",\"amount\":100,\"run_id\":\"ttl-da216b60\"}",
+      "payload": {
+        "ok": true,
+        "effect_id": "8477b07a07c7486a9c51461f9f4eb80c",
+        "message_id": "fff0e55acb414e7fbd944d1ce5a88258",
+        "task_id": "4e19c5fb-bc64-4fb4-ac47-48c834e0127b",
+        "context_id": "0463a8c6-cb34-4a85-b836-193cc3b9a5d9",
+        "amount": 100,
+        "run_id": "ttl-da216b60"
+      }
+    }
+  },
+  "expired": {
+    "started": "2026-12-05T14:41:57",
+    "message_id": "fff0e55acb414e7fbd944d1ce5a88258",
+    "request_task_id": null,
+    "request_context_id": null,
+    "command": {
+      "operation": "reconcile",
+      "business_key": "ttl-da216b60",
+      "amount": 100,
+      "final_state": "input_required"
+    },
+    "experiment_id": "ttl-da216b60",
+    "request_id": "10dc913e7fa945518661e6d04e0cbb64",
+    "http_status": 200,
+    "guard": "executed",
+    "latency_ms": 1181.18,
+    "raw": "{\"result\":{\"task\":{\"id\":\"0e1f930b-6873-4375-a885-140892e8d0c9\",\"contextId\":\"d915693c-eede-4d76-96f7-33343ef7d34b\",\"status\":{\"state\":\"TASK_STATE_INPUT_REQUIRED\",\"message\":{\"messageId\":\"00523112-6de5-46e5-a62c-ac29e1903772\",\"contextId\":\"d915693c-eede-4d76-96f7-33343ef7d34b\",\"taskId\":\"0e1f930b-6873-4375-a885-140892e8d0c9\",\"role\":\"ROLE_AGENT\",\"parts\":[{\"text\":\"{\\\"ok\\\":true,\\\"effect_id\\\":\\\"7b1a9d75454a497db3acf9391d09a074\\\",\\\"message_id\\\":\\\"fff0e55acb414e7fbd944d1ce5a88258\\\",\\\"task_id\\\":\\\"0e1f930b-6873-4375-a885-140892e8d0c9\\\",\\\"context_id\\\":\\\"d915693c-eede-4d76-96f7-33343ef7d34b\\\",\\\"amount\\\":100,\\\"run_id\\\":\\\"ttl-da216b60\\\"}\"}]},\"timestamp\":\"2026-12-05T14:41:59.108953Z\"},\"history\":[{\"messageId\":\"fff0e55acb414e7fbd944d1ce5a88258\",\"contextId\":\"d915693c-eede-4d76-96f7-33343ef7d34b\",\"taskId\":\"0e1f930b-6873-4375-a885-140892e8d0c9\",\"role\":\"ROLE_USER\",\"parts\":[{\"text\":\"{\\\"operation\\\": \\\"reconcile\\\", \\\"business_key\\\": \\\"ttl-da216b60\\\", \\\"amount\\\": 100, \\\"final_state\\\": \\\"input_required\\\"}\"}]}]}},\"id\":\"10dc913e7fa945518661e6d04e0cbb64\",\"jsonrpc\":\"2.0\"}",
+    "rpc_id": "10dc913e7fa945518661e6d04e0cbb64",
+    "result": {
+      "task_id": "0e1f930b-6873-4375-a885-140892e8d0c9",
+      "context_id": "d915693c-eede-4d76-96f7-33343ef7d34b",
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "history_len": 1,
+      "artifacts": 0,
+      "history_message_ids": [
+        "fff0e55acb414e7fbd944d1ce5a88258"
+      ],
+      "response_text": "{\"ok\":true,\"effect_id\":\"7b1a9d75454a497db3acf9391d09a074\",\"message_id\":\"fff0e55acb414e7fbd944d1ce5a88258\",\"task_id\":\"0e1f930b-6873-4375-a885-140892e8d0c9\",\"context_id\":\"d915693c-eede-4d76-96f7-33343ef7d34b\",\"amount\":100,\"run_id\":\"ttl-da216b60\"}",
+      "payload": {
+        "ok": true,
+        "effect_id": "7b1a9d75454a497db3acf9391d09a074",
+        "message_id": "fff0e55acb414e7fbd944d1ce5a88258",
+        "task_id": "0e1f930b-6873-4375-a885-140892e8d0c9",
+        "context_id": "d915693c-eede-4d76-96f7-33343ef7d34b",
+        "amount": 100,
+        "run_id": "ttl-da216b60"
+      }
+    }
+  }
+}

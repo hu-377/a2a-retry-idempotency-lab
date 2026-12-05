@@ -1,0 +1,10 @@
+{"ts": "2026-12-05T18:40:25Z", "monotonic": 88523.705126, "run_id": "legacy-race-8337d6", "message_id": "0843982cb6f044c8889555b48e4f7408", "kind": "cache_check_enter", "key": "legacy-race-8337d6"}
+{"ts": "2026-12-05T18:40:25Z", "monotonic": 88523.7060206, "run_id": "legacy-race-8337d6", "message_id": "0843982cb6f044c8889555b48e4f7408", "kind": "cache_check_result", "hit": false}
+{"ts": "2026-12-05T18:40:25Z", "monotonic": 88523.7065769, "run_id": "legacy-race-8337d6", "message_id": "0b486873067b40298e934312760fc08d", "kind": "cache_check_enter", "key": "legacy-race-8337d6"}
+{"ts": "2026-12-05T18:40:25Z", "monotonic": 88523.7079951, "run_id": "legacy-race-8337d6", "message_id": "0b486873067b40298e934312760fc08d", "kind": "cache_check_result", "hit": false}
+{"ts": "2026-12-05T18:40:25Z", "monotonic": 88524.1176072, "run_id": "legacy-race-8337d6", "message_id": "0843982cb6f044c8889555b48e4f7408", "kind": "forward_after_miss", "key": "legacy-race-8337d6"}
+{"ts": "2026-12-05T18:40:26Z", "monotonic": 88524.764198, "run_id": "legacy-race-8337d6", "message_id": "0b486873067b40298e934312760fc08d", "kind": "forward_after_miss", "key": "legacy-race-8337d6"}
+{"ts": "2026-12-05T18:40:27Z", "monotonic": 88525.693915, "run_id": "legacy-race-8337d6", "message_id": "0b486873067b40298e934312760fc08d", "kind": "upstream_response", "status": 200}
+{"ts": "2026-12-05T18:40:27Z", "monotonic": 88525.6949105, "run_id": "legacy-race-8337d6", "message_id": "0843982cb6f044c8889555b48e4f7408", "kind": "upstream_response", "status": 200}
+{"ts": "2026-12-05T18:40:27Z", "monotonic": 88525.7865095, "run_id": "legacy-race-8337d6", "message_id": "0b486873067b40298e934312760fc08d", "kind": "cache_insert", "key": "legacy-race-8337d6"}
+{"ts": "2026-12-05T18:40:27Z", "monotonic": 88525.7879575, "run_id": "legacy-race-8337d6", "message_id": "0843982cb6f044c8889555b48e4f7408", "kind": "cache_insert", "key": "legacy-race-8337d6"}

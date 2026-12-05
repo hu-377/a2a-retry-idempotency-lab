@@ -1,0 +1,12 @@
+﻿[CRASH] after_effect: start isolated SDK on port 9214
+run_id=after_effect_crash-01-dca83e messageId=2036a8fe9ed347919a5ff86f5290116c
+first transport_error=ReadError('')
+server exit_code=82 (82 means after effect)
+ledger before restart=1
+old taskId=d1959c06-126e-4a23-a897-b3500a19891f
+GetTask after restart: code=-32001 message=Task not found
+retry taskId=083f221a-9730-44c2-ae2a-0965ee5d91fb
+retry rpc_error=None
+ledger after identical retry=2
+  effect_id=d806acd9ec4944fa8e09b8a80054b8ca taskId=d1959c06-126e-4a23-a897-b3500a19891f pid=13256
+  effect_id=2f32b6f244174017a73cf3719510d4ec taskId=083f221a-9730-44c2-ae2a-0965ee5d91fb pid=14920

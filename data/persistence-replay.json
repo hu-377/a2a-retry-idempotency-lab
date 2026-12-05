@@ -1,0 +1,94 @@
+{
+  "run_id": "persist-6026d3c7",
+  "message_id": "c4ebd3efedc44c61bc6d125c77bcab10",
+  "task_id": "80e3aefd-e326-419e-8ce2-35810e206c5a",
+  "context_id": "8c3db4e4-02fb-4acf-9cdf-37b38126d415",
+  "get_before": {
+    "error": {
+      "code": -32001,
+      "message": "Task not found",
+      "data": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "TASK_NOT_FOUND",
+          "domain": "a2a-protocol.org",
+          "metadata": {}
+        }
+      ]
+    },
+    "id": "1e6978c6b53f43bd935cbf6557467f0a",
+    "jsonrpc": "2.0",
+    "_http_status": 200
+  },
+  "replay": {
+    "started": "2026-12-05T14:41:04",
+    "message_id": "c4ebd3efedc44c61bc6d125c77bcab10",
+    "request_task_id": "80e3aefd-e326-419e-8ce2-35810e206c5a",
+    "request_context_id": "8c3db4e4-02fb-4acf-9cdf-37b38126d415",
+    "command": {
+      "operation": "reconcile",
+      "business_key": "persist-6026d3c7",
+      "amount": 100,
+      "final_state": "input_required"
+    },
+    "experiment_id": "persist-6026d3c7",
+    "request_id": "d86a740343494bf0bd849b8a5c9276c5",
+    "http_status": 200,
+    "guard": "message-hit",
+    "latency_ms": 626.84,
+    "raw": "{\"result\": {\"task\": {\"id\": \"80e3aefd-e326-419e-8ce2-35810e206c5a\", \"contextId\": \"8c3db4e4-02fb-4acf-9cdf-37b38126d415\", \"status\": {\"state\": \"TASK_STATE_INPUT_REQUIRED\", \"message\": {\"messageId\": \"a568c222-951b-4ead-84c0-b7805667f0dd\", \"contextId\": \"8c3db4e4-02fb-4acf-9cdf-37b38126d415\", \"taskId\": \"80e3aefd-e326-419e-8ce2-35810e206c5a\", \"role\": \"ROLE_AGENT\", \"parts\": [{\"text\": \"{\\\"ok\\\":true,\\\"effect_id\\\":\\\"65a25d6c35b746c8b55383c4bd029014\\\",\\\"message_id\\\":\\\"c4ebd3efedc44c61bc6d125c77bcab10\\\",\\\"task_id\\\":\\\"80e3aefd-e326-419e-8ce2-35810e206c5a\\\",\\\"context_id\\\":\\\"8c3db4e4-02fb-4acf-9cdf-37b38126d415\\\",\\\"amount\\\":100,\\\"run_id\\\":\\\"persist-6026d3c7\\\"}\"}]}, \"timestamp\": \"2026-12-05T14:40:35.011355Z\"}, \"history\": [{\"messageId\": \"c4ebd3efedc44c61bc6d125c77bcab10\", \"contextId\": \"8c3db4e4-02fb-4acf-9cdf-37b38126d415\", \"taskId\": \"80e3aefd-e326-419e-8ce2-35810e206c5a\", \"role\": \"ROLE_USER\", \"parts\": [{\"text\": \"{\\\"operation\\\": \\\"reconcile\\\", \\\"business_key\\\": \\\"persist-6026d3c7\\\", \\\"amount\\\": 100, \\\"final_state\\\": \\\"input_required\\\"}\"}]}]}}, \"id\": \"d86a740343494bf0bd849b8a5c9276c5\", \"jsonrpc\": \"2.0\"}",
+    "rpc_id": "d86a740343494bf0bd849b8a5c9276c5",
+    "result": {
+      "task_id": "80e3aefd-e326-419e-8ce2-35810e206c5a",
+      "context_id": "8c3db4e4-02fb-4acf-9cdf-37b38126d415",
+      "state": "TASK_STATE_INPUT_REQUIRED",
+      "history_len": 1,
+      "artifacts": 0,
+      "history_message_ids": [
+        "c4ebd3efedc44c61bc6d125c77bcab10"
+      ],
+      "response_text": "{\"ok\":true,\"effect_id\":\"65a25d6c35b746c8b55383c4bd029014\",\"message_id\":\"c4ebd3efedc44c61bc6d125c77bcab10\",\"task_id\":\"80e3aefd-e326-419e-8ce2-35810e206c5a\",\"context_id\":\"8c3db4e4-02fb-4acf-9cdf-37b38126d415\",\"amount\":100,\"run_id\":\"persist-6026d3c7\"}",
+      "payload": {
+        "ok": true,
+        "effect_id": "65a25d6c35b746c8b55383c4bd029014",
+        "message_id": "c4ebd3efedc44c61bc6d125c77bcab10",
+        "task_id": "80e3aefd-e326-419e-8ce2-35810e206c5a",
+        "context_id": "8c3db4e4-02fb-4acf-9cdf-37b38126d415",
+        "amount": 100,
+        "run_id": "persist-6026d3c7"
+      }
+    }
+  },
+  "get_after": {
+    "error": {
+      "code": -32001,
+      "message": "Task not found",
+      "data": [
+        {
+          "@type": "type.googleapis.com/google.rpc.ErrorInfo",
+          "reason": "TASK_NOT_FOUND",
+          "domain": "a2a-protocol.org",
+          "metadata": {}
+        }
+      ]
+    },
+    "id": "e6b57a0b89034747aad7a5316a7bb231",
+    "jsonrpc": "2.0",
+    "_http_status": 200
+  },
+  "effects": [
+    {
+      "amount": 100,
+      "business_key": "persist-6026d3c7",
+      "context_id": "8c3db4e4-02fb-4acf-9cdf-37b38126d415",
+      "effect_id": "65a25d6c35b746c8b55383c4bd029014",
+      "message_id": "c4ebd3efedc44c61bc6d125c77bcab10",
+      "operation": "reconcile",
+      "pid": 10620,
+      "request_key": "c4ebd3efedc44c61bc6d125c77bcab10:80e3aefd-e326-419e-8ce2-35810e206c5a",
+      "run_id": "persist-6026d3c7",
+      "task_id": "80e3aefd-e326-419e-8ce2-35810e206c5a",
+      "ts": "2026-12-05T14:40:35.009Z"
+    }
+  ]
+}

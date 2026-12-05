@@ -1,0 +1,98 @@
+{
+  "run_id": "lost-8d240eb7",
+  "message_id": "854c4f6cf16c413e8d460dbe6470018a",
+  "client_context_id": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+  "first_transport_error": "ReadTimeout('')",
+  "first_task_id": null,
+  "list_total_size": 1,
+  "list_task_ids": [
+    "79e9416f-7004-4a16-b4cc-78385857face"
+  ],
+  "history_matches": [
+    "79e9416f-7004-4a16-b4cc-78385857face"
+  ],
+  "effects_after_list": 1,
+  "list_response": {
+    "result": {
+      "tasks": [
+        {
+          "id": "79e9416f-7004-4a16-b4cc-78385857face",
+          "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+          "status": {
+            "state": "TASK_STATE_INPUT_REQUIRED",
+            "message": {
+              "messageId": "a54a6797-b98e-4fa2-9da4-6f204816390e",
+              "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+              "taskId": "79e9416f-7004-4a16-b4cc-78385857face",
+              "role": "ROLE_AGENT",
+              "parts": [
+                {
+                  "text": "{\"ok\":true,\"effect_id\":\"63e39cad180349039ec4bd00b241786c\",\"message_id\":\"854c4f6cf16c413e8d460dbe6470018a\",\"task_id\":\"79e9416f-7004-4a16-b4cc-78385857face\",\"context_id\":\"ctx-2b5cd1abfa0f40b7834e86b82117696f\",\"amount\":100,\"run_id\":\"lost-8d240eb7\"}"
+                }
+              ]
+            },
+            "timestamp": "2026-12-05T14:34:11.234165Z"
+          },
+          "history": [
+            {
+              "messageId": "854c4f6cf16c413e8d460dbe6470018a",
+              "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+              "taskId": "79e9416f-7004-4a16-b4cc-78385857face",
+              "role": "ROLE_USER",
+              "parts": [
+                {
+                  "text": "{\"operation\": \"reconcile\", \"business_key\": \"lost-8d240eb7\", \"amount\": 100, \"final_state\": \"input_required\", \"response_delay_ms\": 1200}"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "pageSize": 100,
+      "totalSize": 1,
+      "nextPageToken": ""
+    },
+    "id": "98cb30dda602479e86c8d8bea781e4e7",
+    "jsonrpc": "2.0",
+    "_http_status": 200
+  },
+  "recovered_task_id": "79e9416f-7004-4a16-b4cc-78385857face",
+  "get_task_state": "TASK_STATE_INPUT_REQUIRED",
+  "get_task": {
+    "result": {
+      "id": "79e9416f-7004-4a16-b4cc-78385857face",
+      "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+      "status": {
+        "state": "TASK_STATE_INPUT_REQUIRED",
+        "message": {
+          "messageId": "a54a6797-b98e-4fa2-9da4-6f204816390e",
+          "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+          "taskId": "79e9416f-7004-4a16-b4cc-78385857face",
+          "role": "ROLE_AGENT",
+          "parts": [
+            {
+              "text": "{\"ok\":true,\"effect_id\":\"63e39cad180349039ec4bd00b241786c\",\"message_id\":\"854c4f6cf16c413e8d460dbe6470018a\",\"task_id\":\"79e9416f-7004-4a16-b4cc-78385857face\",\"context_id\":\"ctx-2b5cd1abfa0f40b7834e86b82117696f\",\"amount\":100,\"run_id\":\"lost-8d240eb7\"}"
+            }
+          ]
+        },
+        "timestamp": "2026-12-05T14:34:11.234165Z"
+      },
+      "history": [
+        {
+          "messageId": "854c4f6cf16c413e8d460dbe6470018a",
+          "contextId": "ctx-2b5cd1abfa0f40b7834e86b82117696f",
+          "taskId": "79e9416f-7004-4a16-b4cc-78385857face",
+          "role": "ROLE_USER",
+          "parts": [
+            {
+              "text": "{\"operation\": \"reconcile\", \"business_key\": \"lost-8d240eb7\", \"amount\": 100, \"final_state\": \"input_required\", \"response_delay_ms\": 1200}"
+            }
+          ]
+        }
+      ]
+    },
+    "id": "4a070d98906e4a98a70f0f9e6251832c",
+    "jsonrpc": "2.0",
+    "_http_status": 200
+  }
+}
