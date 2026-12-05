@@ -1,40 +1,40 @@
 Unhandled exception
 Traceback (most recent call last):
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\routes\jsonrpc_dispatcher.py", line 334, in handle_requests
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\routes\jsonrpc_dispatcher.py", line 334, in handle_requests
     raw_result = await self._process_non_streaming_request(
                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\telemetry.py", line 270, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\telemetry.py", line 270, in async_wrapper
     result = await func(*args, **kwargs)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\version_validator.py", line 126, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\version_validator.py", line 126, in async_wrapper
     return await func(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\routes\jsonrpc_dispatcher.py", line 531, in _process_non_streaming_request
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\routes\jsonrpc_dispatcher.py", line 531, in _process_non_streaming_request
     return await self._handle_send_message(request_obj, context)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\telemetry.py", line 270, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\telemetry.py", line 270, in async_wrapper
     result = await func(*args, **kwargs)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\routes\jsonrpc_dispatcher.py", line 423, in _handle_send_message
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\routes\jsonrpc_dispatcher.py", line 423, in _handle_send_message
     task_or_message = await self.request_handler.on_message_send(
                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\telemetry.py", line 270, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\telemetry.py", line 270, in async_wrapper
     result = await func(*args, **kwargs)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\request_handlers\request_handler.py", line 285, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\request_handlers\request_handler.py", line 285, in async_wrapper
     return await method(self, params, context, *args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\request_handlers\default_request_handler.py", line 464, in on_message_send
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\request_handlers\default_request_handler.py", line 464, in on_message_send
     await self._cleanup_producer(producer_task, task_id)
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\telemetry.py", line 270, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\telemetry.py", line 270, in async_wrapper
     result = await func(*args, **kwargs)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\request_handlers\default_request_handler.py", line 569, in _cleanup_producer
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\request_handlers\default_request_handler.py", line 569, in _cleanup_producer
     await self._queue_manager.close(task_id)
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\utils\telemetry.py", line 270, in async_wrapper
+  File "<PYTHON_SITE_PACKAGES>\a2a\utils\telemetry.py", line 270, in async_wrapper
     result = await func(*args, **kwargs)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "C:\Users\t1\AppData\Local\Programs\Python\Python312\Lib\site-packages\a2a\server\events\in_memory_queue_manager.py", line 70, in close
+  File "<PYTHON_SITE_PACKAGES>\a2a\server\events\in_memory_queue_manager.py", line 70, in close
     raise NoTaskQueue
 a2a.server.events.queue_manager.NoTaskQueue
 Request Error (ID: bd42a78e8ac14488834a74f00fefdf8f): Code=-32603, Message=''
